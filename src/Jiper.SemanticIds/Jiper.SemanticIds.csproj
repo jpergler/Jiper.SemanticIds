@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- clears the single target from Directory.Build.props -->
+    <TargetFramework />
+    <TargetFrameworks>net10.0;net8.0</TargetFrameworks>
+    <IsPackable>true</IsPackable>
+    <PackageId>Jiper.SemanticIds</PackageId>
+    <Description>Typed semantic IDs such as orders/123: declare [SemanticId("orders")] partial record OrderId and it works with System.Text.Json, ASP.NET Core binding and TypeConverter. No dependencies.</Description>
+    <PackageTags>id;ids;strongly-typed-id;semantic-id;typed-id;value-object;source-generator</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- static members on SemanticId<TSelf> are the API: OrderId.Parse(...), OrderId.New() -->
+    <NoWarn>$(NoWarn);CA1000</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Jiper.SemanticIds.Generators\Jiper.SemanticIds.Generators.csproj" ReferenceOutputAssembly="false" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\Jiper.SemanticIds.Generators\bin\$(Configuration)\netstandard2.0\Jiper.SemanticIds.Generators.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+  </ItemGroup>
+
+</Project>

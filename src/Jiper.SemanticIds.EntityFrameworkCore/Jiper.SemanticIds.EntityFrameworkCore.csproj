@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- clears the single target from Directory.Build.props -->
+    <TargetFramework />
+    <TargetFrameworks>net10.0;net8.0</TargetFrameworks>
+    <IsPackable>true</IsPackable>
+    <PackageId>Jiper.SemanticIds.EntityFrameworkCore</PackageId>
+    <Description>Entity Framework Core support for Jiper.SemanticIds: semantic IDs stored as strings, as keys, foreign keys and in queries.</Description>
+    <PackageTags>id;ids;strongly-typed-id;semantic-id;efcore;entityframeworkcore</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <ProjectReference Include="..\Jiper.SemanticIds\Jiper.SemanticIds.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
