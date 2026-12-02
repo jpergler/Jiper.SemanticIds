@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/incubator/">
+    <Project Path="incubator/Jiper.RavenDB.SemanticIds/Jiper.RavenDB.SemanticIds.csproj" />
+    <Project Path="incubator/Jiper.RavenDB.SemanticIds.Tests/Jiper.RavenDB.SemanticIds.Tests.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Jiper.SemanticIds/Jiper.SemanticIds.csproj" />
     <Project Path="src/Jiper.SemanticIds.Generators/Jiper.SemanticIds.Generators.csproj" />
@@ -6,6 +10,7 @@
     <Project Path="src/Jiper.SemanticIds.EntityFrameworkCore/Jiper.SemanticIds.EntityFrameworkCore.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Jiper.SemanticIds.Generators.Tests/Jiper.SemanticIds.Generators.Tests.csproj" />
     <Project Path="tests/Jiper.SemanticIds.Tests/Jiper.SemanticIds.Tests.csproj" />
   </Folder>
 </Solution>

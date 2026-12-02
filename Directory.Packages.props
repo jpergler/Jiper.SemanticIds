@@ -6,7 +6,8 @@
 
   <ItemGroup Label="Libraries">
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.3" />
-    <PackageVersion Include="RavenDB.Client" Version="7.0.0" />
+    <!-- the lowest supported version; 6.0 is also the last test driver that runs without a RavenDB license -->
+    <PackageVersion Include="RavenDB.Client" Version="6.0.110" />
   </ItemGroup>
 
   <ItemGroup Label="Libraries (net8.0)" Condition="'$(TargetFramework)' == 'net8.0'">
@@ -26,7 +27,7 @@
   <ItemGroup Label="Tests and samples">
     <PackageVersion Include="Microsoft.AspNetCore.TestHost" Version="10.0.15" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.15" />
-    <PackageVersion Include="RavenDB.TestDriver" Version="7.0.0" />
+    <PackageVersion Include="RavenDB.TestDriver" Version="6.0.110" />
     <PackageVersion Include="xunit.v3" Version="4.0.3" />
   </ItemGroup>
 
