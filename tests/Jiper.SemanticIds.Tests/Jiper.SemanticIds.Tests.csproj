@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- test method names read as sentences -->
+    <NoWarn>$(NoWarn);CA1707</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Microsoft.AspNetCore.TestHost" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Jiper.SemanticIds\Jiper.SemanticIds.csproj" />
+    <ProjectReference Include="..\..\src\Jiper.SemanticIds.Generators\Jiper.SemanticIds.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\src\Jiper.SemanticIds.NewtonsoftJson\Jiper.SemanticIds.NewtonsoftJson.csproj" />
+    <ProjectReference Include="..\..\src\Jiper.SemanticIds.EntityFrameworkCore\Jiper.SemanticIds.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Jiper.SemanticIds/Jiper.SemanticIds.csproj" />
+    <Project Path="src/Jiper.SemanticIds.Generators/Jiper.SemanticIds.Generators.csproj" />
+    <Project Path="src/Jiper.SemanticIds.NewtonsoftJson/Jiper.SemanticIds.NewtonsoftJson.csproj" />
+    <Project Path="src/Jiper.SemanticIds.EntityFrameworkCore/Jiper.SemanticIds.EntityFrameworkCore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Jiper.SemanticIds.Tests/Jiper.SemanticIds.Tests.csproj" />
+  </Folder>
+</Solution>
