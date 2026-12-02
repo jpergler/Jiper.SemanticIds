@@ -5,6 +5,8 @@
     as the Jiper.RavenDB.SemanticIds package, like every other RavenDB integration.
   -->
   <PropertyGroup>
+    <!-- clears the single target from Directory.Build.props -->
+    <TargetFramework />
     <TargetFrameworks>net10.0;net8.0</TargetFrameworks>
     <IsPackable>false</IsPackable>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>

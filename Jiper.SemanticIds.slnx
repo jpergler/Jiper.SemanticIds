@@ -3,6 +3,9 @@
     <Project Path="incubator/Jiper.RavenDB.SemanticIds/Jiper.RavenDB.SemanticIds.csproj" />
     <Project Path="incubator/Jiper.RavenDB.SemanticIds.Tests/Jiper.RavenDB.SemanticIds.Tests.csproj" />
   </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Jiper.SemanticIds.Sample/Jiper.SemanticIds.Sample.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Jiper.SemanticIds/Jiper.SemanticIds.csproj" />
     <Project Path="src/Jiper.SemanticIds.Generators/Jiper.SemanticIds.Generators.csproj" />

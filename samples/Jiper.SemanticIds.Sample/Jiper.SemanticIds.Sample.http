@@ -1,0 +1,16 @@
+@host = http://localhost:5080
+
+### A customer by the local part of the ID
+GET {{host}}/customers/alice
+
+### Place an order: the body carries full IDs
+POST {{host}}/orders
+Content-Type: application/json
+
+{ "customerId": "customers/alice", "item": "Coffee" }
+
+### Orders of a customer, by the full ID in the query string
+GET {{host}}/orders?customerId=customers/alice
+
+### An ID of the wrong type is a 400 Bad Request
+GET {{host}}/orders?customerId=orders/1
